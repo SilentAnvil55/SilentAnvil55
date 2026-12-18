@@ -1,16 +1,24 @@
-## Hi there 👋
+# Morning, I'm SilentAnvil55 🎮
 
-<!--
-**SilentAnvil55/SilentAnvil55** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer · Getting better at Lua
 
-Here are some ideas to get you started:
+### Toolbox
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- PHP
+- Perl
+- Bash
+- Scala
+- Kotlin
+
+### A few things about me
+
+- 💬 Ask me about Python
+- 🔭 Currently building a local-first app
+- 🎯 Interested in databases and Linux
+
+### Away from the keyboard
+
+- Never far from street photography
+- Trying to keep the plants alive
+
+_Thanks for stopping by!_
